@@ -5,10 +5,11 @@ Every Immich file we patch. Keep this list short.
 | File | Why | Merge risk |
 |------|-----|------------|
 | `mobile/android/app/build.gradle` | `applicationId` `app.alextran.immich.offline` | Low |
-| `mobile/android/app/src/main/AndroidManifest.xml` | Launcher `Immich Offline`, OAuth `app.immich.offline` | Low |
+| `mobile/android/app/src/main/AndroidManifest.xml` | Launcher `Immich Offline`, OAuth `app.immich.offline`, icon activity-aliases | Low |
+| `mobile/android/app/src/main/kotlin/app/alextran/immich/MainActivity.kt` | Register launcher-icon method channel | Low |
 | `mobile/android/app/src/debug/AndroidManifest.xml` | Debug launcher name | Low |
 | `mobile/lib/services/oauth.service.dart` | OAuth callback scheme | Low |
-| `mobile/lib/main.dart` | Prefetch on open / resume | Medium |
+| `mobile/lib/main.dart` | Prefetch on open / resume, reapply launcher icon | Medium |
 | `mobile/lib/pages/common/settings.page.dart` | Gallery offline settings entry | Medium |
 | `mobile/lib/presentation/pages/search/search.page.dart` | Pinned quick link under Favorites | Medium |
 | `mobile/lib/presentation/pages/library.page.dart` | Two-up collection cards | Low |

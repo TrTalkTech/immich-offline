@@ -21,6 +21,7 @@ import 'package:immich_mobile/widgets/settings/preference_settings/preference_se
 import 'package:immich_ui/immich_ui.dart';
 // FORK(gallery-offline): begin
 import 'package:immich_mobile/fork/gallery_offline/ui/fork_settings_nav_card.dart';
+import 'package:immich_mobile/fork/gallery_offline/ui/launcher_icon_nav_card.dart';
 
 // FORK(gallery-offline): end
 
@@ -110,6 +111,7 @@ class _MobileLayout extends ConsumerWidget {
     // FORK(gallery-offline): begin
     final List<Widget> settings = [
       const ForkSettingsNavCard(),
+      const ForkLauncherIconNavCard(),
       ...SettingSection.visible(ref)
           .expand(
             (setting) => setting == SettingSection.beta

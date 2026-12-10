@@ -46,6 +46,7 @@ import 'package:immich_mobile/utils/migration.dart';
 import 'package:immich_mobile/wm_executor.dart';
 // FORK(gallery-offline): begin
 import 'package:immich_mobile/fork/gallery_offline/providers/gallery_offline.provider.dart';
+import 'package:immich_mobile/fork/gallery_offline/services/launcher_icon_platform.dart';
 // FORK(gallery-offline): end
 import 'package:immich_ui/immich_ui.dart';
 import 'package:intl/date_symbol_data_local.dart';
@@ -261,6 +262,7 @@ class ImmichAppState extends ConsumerState<ImmichApp> with WidgetsBindingObserve
         );
       }
       // FORK(gallery-offline): begin
+      unawaited(applyStoredLauncherIcon());
       unawaited(ref.read(galleryOfflinePrefetchProvider.notifier).maybeStartOnOpen());
       // FORK(gallery-offline): end
     });

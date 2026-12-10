@@ -18,6 +18,7 @@ Upstream Immich remains installable next to this app. Fork-only code lives under
 - **Prefetch on open** — optional background download after launch.
 - **Pause / Download now / Apply eviction** — control the queue; eviction removes out-of-scope gallery copies while keeping pins and protected album/favorites scope.
 - **Pin (Android)** — pin/unpin from the asset action sheet; pinned items download to the gallery and are protected from auto-eviction. List: **Search → Pinned**.
+- **Launcher icon** — monochrome by default. Settings → **App icon** switches between Monochrome and Original. Both icons stay in the APK.
 - **No re-upload loop** — the `DCIM/Immich` album is auto-excluded from backup; hashing still runs so timeline assets merge with local originals.
 - **Metadata preserved** — originals keep EXIF dates/GPS (no re-encode).
 
@@ -32,6 +33,7 @@ Does **not** include the old private app-cache offline implementation or the tag
 - **Prefetch при открытии** — фоновая загрузка после запуска.
 - **Pause / Download now / Apply eviction** — управление очередью; eviction удаляет копии вне области, сохраняя пины и защищённый scope.
 - **Pin (Android)** — закрепить/открепить из action sheet; пин качается в галерею и не вытесняется. Список: **Search → Pinned**.
+- **Значок** — по умолчанию чёрно-белый. Настройки → **Значок приложения**: чёрно-белый или оригинал. Оба значка остаются в APK.
 - **Без повторной загрузки на сервер** — альбом `DCIM/Immich` исключается из backup; hashing всё равно идёт, чтобы ассеты в таймлайне сливались с локальными оригиналами.
 - **Метаданные** — EXIF дата/GPS сохраняются (без перекодирования).
 
